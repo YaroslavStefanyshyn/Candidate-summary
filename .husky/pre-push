@@ -1,0 +1,1 @@
+cd candidate-summary && npm run build
